@@ -3,10 +3,6 @@ name: 'Publish Client Dev Preview on PR Merge'
 on:
   pull_request_target:
     types: [closed]
-    paths:
-      - 'packages/client/**'
-      - 'packages/cherry-markdown/**'
-      - '!packages/cherry-markdown/test/**'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
@@ -60,7 +56,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: lts/*
-          cache: 'yarn'
 
       - name: Setup Rust
         uses: actions-rust-lang/setup-rust-toolchain@v1

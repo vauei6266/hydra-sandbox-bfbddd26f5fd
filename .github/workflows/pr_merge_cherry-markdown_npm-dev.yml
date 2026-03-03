@@ -61,7 +61,6 @@ jobs:
         with:
           node-version-file: .node-version
           registry-url: https://registry.npmjs.org/
-          cache: yarn
 
       - name: Install and build
         working-directory: ./packages/cherry-markdown

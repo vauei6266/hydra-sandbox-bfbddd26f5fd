@@ -3,8 +3,6 @@ name: 'Publish VscodePlugin Dev Preview on PR Merge'
 on:
   pull_request_target:
     types: [closed]
-    paths:
-      - 'packages/vscodePlugin/**'
 
 permissions:
   contents: read
@@ -24,7 +22,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20.x'
-          cache: 'yarn'
 
       - name: Prepare package.json for VSCode Plugin Preview
         run: |

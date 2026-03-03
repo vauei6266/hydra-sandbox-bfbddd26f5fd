@@ -18,7 +18,6 @@ jobs:
         with:
           node-version-file: .node-version
           registry-url: https://registry.npmjs.org/
-          cache: yarn
 
       - name: Install dependencies
         run: yarn install
